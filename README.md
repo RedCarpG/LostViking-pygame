@@ -11,14 +11,14 @@ downloads the Python runtime and the game.
 
 A StarCraft II themed vertical shooter: fly a Terran Viking from a Terran Starport, through an
 asteroid field and the Protoss outposts, to the Protoss Stargate and its Carrier. See the
-[game intro](https://github.com/RedCarpG/DOCS/blob/main/lost_viking/README.md)
-([中文介绍](https://github.com/RedCarpG/DOCS/blob/main/lost_viking/README_zh.md)) for more screenshots.
+[game intro](https://github.com/RedCarpG/assets/blob/main/lost_viking/README.md)
+([中文介绍](https://github.com/RedCarpG/assets/blob/main/lost_viking/README_zh.md)) for more screenshots.
 
 <p>
-<img src="https://github.com/RedCarpG/DOCS/blob/main/lost_viking/route_2_asteroids.png?raw=true" width="49%" alt="Asteroid field">
-<img src="https://github.com/RedCarpG/DOCS/blob/main/lost_viking/route_4_outposts.png?raw=true" width="49%" alt="Protoss outposts">
-<img src="https://github.com/RedCarpG/DOCS/blob/main/lost_viking/route_5_stargate.png?raw=true" width="49%" alt="Stargate">
-<img src="https://github.com/RedCarpG/DOCS/blob/main/lost_viking/route_6_carrier.png?raw=true" width="49%" alt="Carrier">
+<img src="https://raw.githubusercontent.com/RedCarpG/assets/main/lost_viking/route_2_asteroids.png" width="49%" alt="Asteroid field">
+<img src="https://raw.githubusercontent.com/RedCarpG/assets/main/lost_viking/route_4_outposts.png" width="49%" alt="Protoss outposts">
+<img src="https://raw.githubusercontent.com/RedCarpG/assets/main/lost_viking/route_5_stargate.png" width="49%" alt="Stargate">
+<img src="https://raw.githubusercontent.com/RedCarpG/assets/main/lost_viking/route_6_carrier.png" width="49%" alt="Carrier">
 </p>
 
 In motion:
